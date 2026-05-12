@@ -1,0 +1,11 @@
+# Disable PHP execution in the uploads directory
+<Files *.php>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+# Prevent script execution even if renamed
+php_flag engine off
+
+# Disable directory browsing
+Options -Indexes

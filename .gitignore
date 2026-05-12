@@ -1,0 +1,10 @@
+# NexLearn Git Ignore
+lms.db
+sessions/
+uploads/*
+!uploads/.htaccess
+*.log
+.DS_Store
+Thumbs.db
+php.ini
+.user.ini
